@@ -1,6 +1,8 @@
 # Terraform AWS VPC Module Customised
+<img width="1082" height="532" alt="image" src="https://github.com/user-attachments/assets/e492bd6f-2ab4-4d24-be20-5f2832f69abe" />
 
-![alt text](images/vpc.jpg)
+
+
 
 This module is going to create the following resources. for HA we are going to get first 2 AZ.
 
